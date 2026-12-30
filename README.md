@@ -24,12 +24,6 @@ SaaS for architects and design offices: import a building model (IFC / Archicad 
 ### [PDF2SKP](https://github.com/jakubkowalczyk-builds/PDF2SKP) — vector floor plan → tagged SketchUp model
 Open-source CLI + SketchUp extension that turns a layered vector PDF or DXF into a 3D model: walls, slab, door and window openings, each on its own tag. Geometry is a dependency-light Python core (PyMuPDF + Shapely), the SketchUp side is a thin Ruby importer. Deterministic output, 23 tests.
 
-### Job-hunt automation (private)
-A pipeline that collects offers from Polish job boards, scores them against a profile with an LLM, drafts tailored CVs, and keeps full offer texts in SQLite with FTS5 + vector search (qwen3-embedding, 4096-d). 700+ offers indexed; PDF/DOCX CV generation with an LLM review pass.
-
-### [apple-health-parser](https://github.com/jakubkowalczyk-builds/apple-health-parser)
-Python package that parses, analyses and plots Apple HealthKit exports.
-
 ---
 
 *Looking for entry-level / junior roles in AI automation, process automation, Python backend, or technical AI in non-IT companies.*
