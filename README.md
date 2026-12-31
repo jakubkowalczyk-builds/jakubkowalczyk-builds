@@ -24,6 +24,9 @@ SaaS for architects and design offices: import a building model (IFC / Archicad 
 ### [PDF2SKP](https://github.com/jakubkowalczyk-builds/PDF2SKP) — vector floor plan → tagged SketchUp model
 Open-source CLI + SketchUp extension that turns a layered vector PDF or DXF into a 3D model: walls, slab, door and window openings, each on its own tag. Geometry is a dependency-light Python core (PyMuPDF + Shapely), the SketchUp side is a thin Ruby importer. Deterministic output, 23 tests.
 
+### [RWDZ Mapa](https://github.com/jakubkowalczyk-builds/rwdz-mapa) — building permits on a map
+203,525 geocoded building-permit applications from the Polish GUNB register (Łódzkie, 2014–2026): PostgreSQL + PostGIS data pipeline, parcel-level geocoding, category classifier, and a Next.js / Mapbox front end with heatmap and time/category filters. Ships with a 20k sample dataset.
+
 ---
 
 *Looking for entry-level / junior roles in AI automation, process automation, Python backend, or technical AI in non-IT companies.*
